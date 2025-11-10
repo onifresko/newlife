@@ -1,0 +1,2 @@
+git add new_file.txt
+git commit -m "Добавлен новый файл"
